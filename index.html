@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Угадай число</title>
+    <link rel="icon" href="img/icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="conteiner">
+            <div class="content_group">
+                <div class="content">
+                    <h1>Угадай число!</h1>
+                    <p class="text">Я загадала число от 1 до 10. <br> Попробуй угадать!</p>
+                    <input type="number" id="guess" placeholder="Введите число" />
+                    <button onclick="checkGuess()">Угадать</button>
+                    <p id="result"></p>
+                    <button onclick="restartGame()">Начать заново</button>
+                </div>
+            </div> 
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
